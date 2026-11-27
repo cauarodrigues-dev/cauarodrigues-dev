@@ -11,4 +11,4 @@ Trabalho no desenvolvimento de plataformas SaaS e soluções digitais para empre
 
 ### 🛠️ Linguagens e ferramentas que utilizo
 
-
+[![My Skills](https://skillicons.dev/icons?i=js,nodejs,python)](https://skillicons.dev/)
