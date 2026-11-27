@@ -1,10 +1,14 @@
 ## Olá, seja bem-vindo(a) ao meu perfil!
 
-Me chamo MCLOVIN e sou desenvolvedor de software, com foco em desenvolvimento Web e Backend.
+Me chamo Cauã mais conhecido por MCLOVIN
 
 ### Atualmente sou cofundador e desenvolvedor da Austrion
+- 
+- 
+- 
 
 Trabalho no desenvolvimento de plataformas SaaS e soluções digitais para empresas, participando do desenvolvimento frontend e backend.
 
-### 🛠️ Tecnologias
+### 🛠️ Linguagens e ferramentas que utilizo
+
 
